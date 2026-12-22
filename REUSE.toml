@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Smartphone-Passive-Brain-Computer-Interface-Multi-Modal"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Smartphone-Passive-Brain-Computer-Interface-Multi-Modal)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Smartphone-Passive-Brain-Computer-Interface-Multi-Modal"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
